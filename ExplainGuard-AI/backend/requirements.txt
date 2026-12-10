@@ -1,0 +1,27 @@
+fastapi==0.128.0
+uvicorn[standard]==0.38.0
+pydantic==2.12.0
+pydantic-settings==2.12.0
+sqlalchemy==2.0.41
+aiosqlite==0.22.1
+python-jose[cryptography]==3.5.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.20
+aiofiles==25.1.0
+
+# ML
+numpy==1.26.4
+pandas>=2.2.2
+scikit-learn==1.5.1
+xgboost==2.1.1
+lightgbm==4.5.0
+imbalanced-learn==0.12.3
+shap==0.45.1
+lime==0.2.0.1
+river==0.23.0
+joblib==1.4.2
+
+# Dev / Test
+pytest==9.2.0
+pytest-asyncio==1.5.0
+httpx>=0.27.0

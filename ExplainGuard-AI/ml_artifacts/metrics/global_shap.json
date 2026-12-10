@@ -1,0 +1,98 @@
+[
+  {
+    "feature": "if_anomaly_score",
+    "label": "Isolation Forest Anomaly",
+    "mean_abs_shap": 5.05267,
+    "mean_shap": -4.78986
+  },
+  {
+    "feature": "amount",
+    "label": "Transaction Amount",
+    "mean_abs_shap": 1.23741,
+    "mean_shap": -1.1084
+  },
+  {
+    "feature": "distance_from_home_km",
+    "label": "Distance from Home (km)",
+    "mean_abs_shap": 1.03431,
+    "mean_shap": -1.00838
+  },
+  {
+    "feature": "velocity_1h",
+    "label": "Transactions (1h)",
+    "mean_abs_shap": 1.01583,
+    "mean_shap": -0.93586
+  },
+  {
+    "feature": "log_amount",
+    "label": "Log(Amount)",
+    "mean_abs_shap": 0.44719,
+    "mean_shap": -0.40791
+  },
+  {
+    "feature": "device_mismatch",
+    "label": "Device Mismatch",
+    "mean_abs_shap": 0.44387,
+    "mean_shap": -0.38896
+  },
+  {
+    "feature": "is_new_merchant",
+    "label": "New Merchant",
+    "mean_abs_shap": 0.35481,
+    "mean_shap": -0.32315
+  },
+  {
+    "feature": "velocity_24h",
+    "label": "Transactions (24h)",
+    "mean_abs_shap": 0.32808,
+    "mean_shap": -0.24832
+  },
+  {
+    "feature": "transaction_hour",
+    "label": "Transaction Hour",
+    "mean_abs_shap": 0.27719,
+    "mean_shap": -0.1651
+  },
+  {
+    "feature": "is_high_risk_country",
+    "label": "High-Risk Country",
+    "mean_abs_shap": 0.18915,
+    "mean_shap": -0.1571
+  },
+  {
+    "feature": "day_of_week",
+    "label": "Day of Week",
+    "mean_abs_shap": 0.16642,
+    "mean_shap": 0.16584
+  },
+  {
+    "feature": "failed_attempts_24h",
+    "label": "Failed Attempts (24h)",
+    "mean_abs_shap": 0.16031,
+    "mean_shap": -0.14447
+  },
+  {
+    "feature": "card_age_days",
+    "label": "Card Age (days)",
+    "mean_abs_shap": 0.12964,
+    "mean_shap": 0.00247
+  },
+  {
+    "feature": "is_weekend",
+    "label": "Weekend Transaction",
+    "mean_abs_shap": 0.05798,
+    "mean_shap": 0.05798
+  },
+  {
+    "feature": "is_international",
+    "label": "International Card",
+    "mean_abs_shap": 0.04834,
+    "mean_shap": -0.03534
+  },
+  {
+    "feature": "amount_ratio",
+    "label": "Amount/Historical Ratio",
+    "mean_abs_shap": 0.04017,
+    "mean_shap": -0.03194
+  }
+]

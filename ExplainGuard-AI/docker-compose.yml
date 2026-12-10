@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: explainguard-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - SECRET_KEY=production_secret_key_change_me_32bytes_hex
+      - DEBUG=False
+      - RISK_THRESHOLD_HIGH=0.70
+      - RISK_THRESHOLD_REVIEW=0.40
+    volumes:
+      - ./data:/app/data
+      - ./ml_artifacts:/app/ml_artifacts
+    restart: unless-stopped
+
+  frontend:
+    image: node:20-alpine
+    container_name: explainguard-frontend
+    working_dir: /app
+    volumes:
+      - ./frontend:/app
+    ports:
+      - "5173:5173"
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    depends_on:
+      - backend
+    restart: unless-stopped

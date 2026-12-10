@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/explainGuard.db
+data/raw/*.csv
+node_modules/
+frontend/dist/
+.DS_Store
+*.log

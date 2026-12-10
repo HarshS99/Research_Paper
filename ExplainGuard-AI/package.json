@@ -1,0 +1,12 @@
+{
+  "name": "explainguard-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ExplainGuard AI — Explainable & Drift-Adaptive Financial Fraud Detection Platform",
+  "scripts": {
+    "install:all": "npm --prefix frontend install",
+    "postinstall": "npm --prefix frontend install",
+    "build": "npm --prefix frontend run build",
+    "start": "bash run.sh"
+  }
+}
